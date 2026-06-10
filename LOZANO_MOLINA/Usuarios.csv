@@ -1,0 +1,5 @@
+Cuenta;Nombres;Apellidos;Cargo;Dependencia;Oficina;Telefono;Email;Compania;Ciudad;Estado
+1001;Juan;Perez;Analista;TI;101;3001234567;juan@empresa.com;ABC;Bogota;Activo
+1002;Maria;Lopez;Ingeniera;Redes;102;3007654321;maria@empresa.com;ABC;Bogota;Activo
+1003;Carlos;Gomez;Soporte;TI;103;3001112233;carlos@empresa.com;ABC;Bogota;Activo
+1004;Ana;Martinez;Jefe;Sistemas;104;3004445566;ana@empresa.com;ABC;Bogota;Activoo
